@@ -3,7 +3,7 @@ package jagm.classicpipes.client.screen;
 import jagm.classicpipes.inventory.menu.AdvancedCopperFluidPipeMenu;
 import jagm.classicpipes.util.MiscUtil;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.render.RenderPipelines;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
