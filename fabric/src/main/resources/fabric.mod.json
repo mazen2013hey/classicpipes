@@ -30,10 +30,10 @@
         "${mod_id}.fabric.mixins.json"
     ],
     "depends": {
-        "fabricloader": ">=${fabric_loader_version}",
+        "fabricloader": ">=0.20.1",
         "fabric-api": "*",
-        "minecraft": "~${minecraft_version}",
-        "java": ">=${java_version}"
+        "minecraft": ">=26.4",
+        "java": ">=21"
     },
     "suggests": {
         "another-mod": "*"
