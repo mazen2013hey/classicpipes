@@ -11,18 +11,19 @@ jobs:
       - name: Récupérer le code source
         uses: actions/checkout@v4
 
-      - name: Installer Java 21
+      - name: Installer Java 25
         uses: actions/setup-java@v4
         with:
-          java-version: '21'
+          java-version: '25'
           distribution: 'temurin'
-          cache: 'gradle'
 
-      - name: Rendre gradlew exécutable
-        run: chmod +x gradlew
+      - name: Installer Gradle 9.8.0
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.8.0'
 
       - name: Compiler la version Fabric
-        run: ./gradlew :fabric:build --stacktrace
+        run: gradle :fabric:build --stacktrace
 
       - name: Sauvegarder le fichier .jar compilé
         if: success()
